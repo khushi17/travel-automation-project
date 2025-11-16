@@ -1,0 +1,77 @@
+[
+    {
+        "employee": "Asha Patel",
+        "destination": "New York",
+        "flight": {
+            "employee": "Asha Patel",
+            "flight_number": "UA195",
+            "from": "Chicago",
+            "to": "New York",
+            "price": 735
+        },
+        "hotel": {
+            "hotel_name": "Hyatt",
+            "price_per_night": 245
+        }
+    },
+    {
+        "employee": "John Smith",
+        "destination": "Los Angeles",
+        "flight": {
+            "employee": "John Smith",
+            "flight_number": "UA497",
+            "from": "Chicago",
+            "to": "Los Angeles",
+            "price": 628
+        },
+        "hotel": {
+            "hotel_name": "Hilton",
+            "price_per_night": 186
+        }
+    },
+    {
+        "employee": "Priya Shah",
+        "destination": "Miami",
+        "flight": {
+            "employee": "Priya Shah",
+            "flight_number": "UA589",
+            "from": "Chicago",
+            "to": "Miami",
+            "price": 432
+        },
+        "hotel": {
+            "hotel_name": "Hilton",
+            "price_per_night": 266
+        }
+    },
+    {
+        "employee": "Mark Johnson",
+        "destination": "Seattle",
+        "flight": {
+            "employee": "Mark Johnson",
+            "flight_number": "UA845",
+            "from": "Chicago",
+            "to": "Seattle",
+            "price": 310
+        },
+        "hotel": {
+            "hotel_name": "Hyatt",
+            "price_per_night": 228
+        }
+    },
+    {
+        "employee": "Riya Kothari",
+        "destination": "Boston",
+        "flight": {
+            "employee": "Riya Kothari",
+            "flight_number": "UA837",
+            "from": "Chicago",
+            "to": "Boston",
+            "price": 518
+        },
+        "hotel": {
+            "hotel_name": "Hilton",
+            "price_per_night": 238
+        }
+    }
+]
